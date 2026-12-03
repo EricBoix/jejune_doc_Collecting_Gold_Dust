@@ -40,6 +40,7 @@ class StructuralInfo(StructuralInfoBase):
             "DiacriticsFoldToBaseLetters",
             "SmileyGlyphsFoldToAnEmoticon",
             "IllustrationRepeatingBodyIsDropped",
+            "RunningHeaderIsRemovedByPattern",
         }
     )
 

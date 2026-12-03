@@ -12,51 +12,12 @@ class Sanitizer:
     def sanitize_page_text(self, extracted_page):
         """
         After extraction of the text from the original pdf, some ad hoc
-        manual cleaning is alas required e.g. remove the header of the page.
+        manual cleaning is alas required. The header of the page is removed
+        beforehand by the rule RunningHeaderIsRemovedByPattern, from the pattern
+        that StructuralInfo.get_page_header declares.
         """
-        self._sanitize_remove_header(extracted_page)
         if self.chapter_splitter.holds_new_chapter(extracted_page):
             self._sanitize_fix_illumination(extracted_page)
-
-    def _sanitize_remove_header(self, extracted_page):
-        if self.chapter_splitter.holds_new_chapter(extracted_page):
-            # Chapters have no headers
-            return
-
-        header_less_page_text = extracted_page.text
-        # Make sure the exact header text is encountered
-        header_text = self.structural_info.get_page_header(extracted_page)
-        if not re.match("^" + header_text, header_less_page_text):
-            print(
-                "Header <<",
-                header_text,
-                ">> not found on pdf page ",
-                extracted_page.page_number,
-                " ",
-                end="",
-            )
-            print(
-                "(that is reader page number ",
-                extracted_page.page_layout.reader_page_number,
-                ")",
-            )
-            original_page_text = extracted_page.original_pdf_page.extract_text(
-                extraction_mode="layout"
-            )
-            print("Pdf original text : ", repr(original_page_text))
-            print("Exiting.")
-            sys.exit()
-        # Proceed with the removal of the header
-        # Only remove the header found at the very beginning of the page:
-        # an unanchored removal would also strip e.g. every "x" of the body
-        # when the header is the page number "x".
-        header_less_page_text = re.sub(
-            "^" + header_text, "", header_less_page_text, count=1
-        )
-        # Eventually, remove some possibly leaving whitespaces
-        header_less_page_text = header_less_page_text.lstrip()
-        # Eventually update the extracted_page
-        extracted_page.text = header_less_page_text
 
     def _sanitize_fix_illumination(self, extracted_page):
         """Chapters beginnings (that is the first page of a new chapter) start
