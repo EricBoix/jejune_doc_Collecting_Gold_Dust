@@ -8,6 +8,7 @@ from pdf_to_markdown import (
     PublicationInfo,
     StructuralInfoBase,
 )
+from DropCapIsRepaired import DropCapIsRepaired
 from Sanitizer import Sanitizer
 
 
@@ -41,8 +42,13 @@ class StructuralInfo(StructuralInfoBase):
             "SmileyGlyphsFoldToAnEmoticon",
             "IllustrationRepeatingBodyIsDropped",
             "RunningHeaderIsRemovedByPattern",
+            "DropCapIsRepaired",
         }
     )
+
+    # The rules that only this book has (see pdf-to-markdown, docs/): the
+    # repair of the illuminated initial of its chapters.
+    book_rules = (DropCapIsRepaired(),)
 
     class chapter_splitter(ChapterSplitter):
         """Chapter splitter for Collecting Gold Dust.
