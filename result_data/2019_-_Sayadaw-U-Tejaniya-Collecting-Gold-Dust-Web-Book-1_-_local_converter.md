@@ -98,6 +98,8 @@ We have also used the singular "they" as a gender-neutral pronoun where possible
 
 Pali and English words have been used throughout the book although we have limited Pali usage to make this daily life book as accessible as possible.
 
+<!-- Converter note: redundant illustration removed, page reader=4 pdf=21 -->
+
 <!-- page reader=5 pdf=22 -->
 
 ## A Note from the Teacher
@@ -115,6 +117,7 @@ I was about 13 years old when I started to meditate. I worked with a technique t
 I quickly caught on that when I maintained detailed mindfulness throughout the day, the feelings of calm and pleasantness could be sustained so I was zealous in maintaining mindfulness. He also told me something that really stuck with me: be happy when I noticed anything about myself because it meant that I was aware of myself, that I was mindful. I was so focused on the mindfulness that anything I noticed about myself became a source of joy: it meant I was mindful! It never mattered to me even if I discovered an undesirable quality because the point I saw was that I was mindful.
 
 Sayadawgyi often asked me why certain things happened when I went to him to describe my experiences. One episode in particular was when he asked me to find out why the abdomen rises and falls (that was my main object at that time) and I said it was because of the breath. Then he asked why there was breathing. I did not know this answer, which prompted a six-day search to find out. Every day, at every sit, the question dogged my observation of the breath and I remember on day six when the curious mind thought about why it was breathing and I saw the desire to breathe. This episode and the success I had in finding the answer was so thrilling that I ran out of the dhamma hall immediately to tell my teacher the answer.
+<!-- Converter note: redundant illustration removed, page reader=8 pdf=25 -->
 <!-- page reader=9 pdf=26 -->
 It has fueled an eternal curiosity in me to observe and investigate, which of course has led to all sorts of discoveries.
 
@@ -145,6 +148,7 @@ It was not as much fun anymore by then because all my friends had already moved 
 Initially I forgot about my unhappiness after a while, because it wasn't very strong then and the depression seemed to go away. When it returned a second time, I got fed up of feeling mopey and angrily railed against the emotion and willed myself to overcome it that way.
 
 While I was working with my father, I got more of an opportunity to go for longer retreats at my teacher's monastery too, than when I had been in school. My father had no objections to my going and I mostly did the customary days off during the Burmese New Year. At one point I thought I wanted to be a monk for life and told my family and my teacher and they were all happy for me. Ten months in, my mind had changed again, and I just could not stay at the center any longer. My teacher gently tried to persuade me to stay but when my mind was made up there was no changing it.
+<!-- Converter note: redundant illustration removed, page reader=14 pdf=31 -->
 <!-- page reader=15 pdf=32 -->
 I went home. Ironically it was right on the way home in the taxi from that retreat that I actually descended into the deepest depression of my life. In hindsight, I think the feelings that came up had something to do with some insights into dukkha not being fully understood or realized. Sitting in the taxi on the way home I began to feel irrational fears. I was sure the policeman on the street knew about all my misbehaviors. I went home fearful. This time I could not shake the feelings that overtook me and it was two long years of depression at home before I finally turned in desperation to meditation again, but this time I did not go to the monastery. Circumstances did not permit. My father was getting older and I could not take time off like I had done before.
 I did try to take short holidays to places I had gone to with my friends before but nothing helped. I could not be happy. I only sought out meditation when it became my very last resort.
@@ -171,6 +175,8 @@ I didn't want to suffer and the temporary peace I got did not satisfy the mind's
 
 I worked at my father's shop, trying to cope with the demands of the business in my state of anxiety, uncertainty, and fear. I often felt unable to make the decisions that had to be made. Very often, the decisions just had to be made, without regard as to whether they were right or wrong, because my state of mind did not allow me this perspective. Sometimes I would make the wrong decisions and had to deal with the fall out of that too. Through it all, I would turn my attention to the suffering, or the breath as much as I could. If the feelings were particularly harsh, I could neither face those feelings nor watch the breath successfully, then I turned to the mentholated inhaler.
 The Vicks inhaler is a small tube with some mentholated ointment or oil inside that one can inhale through the tube. The sensation in the nose when I inhaled it would help to bring the mind's attention back, and if I was really desperate I would inhale sharply to get a really strong sharp sensation that would get the mind's attention, helping to gain control over getting mentally overwhelmed.
+
+<!-- Converter note: redundant illustration removed, page reader=20 pdf=37 -->
 
 <!-- page reader=21 pdf=38 -->
 
@@ -217,6 +223,7 @@ When a retreat begins, defilements will negotiate with the yogi: "Okay, how long
 When I was younger, I went for long retreats of six to ten months at a time. My mind cleared up while I was in retreat but I stopped practicing back home and my mind went back to square one. My life did not change. I never listened to my teacher's advice to continue practicing at home and got into deep trouble! It was only when I was in the deepest trouble that I saw the need to work it out in daily life. I began to practice continuously at home and realized the need to meditate all the time.
 
 When you return home, remember that you are there, at home. You should remain in the present moment there. The present moment is the only real thing.
+<!-- Converter note: redundant illustration removed, page reader=28 pdf=45 -->
 <!-- page reader=29 pdf=46 -->
 Stay where you are because the now is always now, there is no "after now." You're trying to have mindfulness in this mind and the only effort is to remember to be mindful in the present moment. Through everything in your life you are remembering to be mindful, remembering how to be mindful, and building and maintaining samadhi, or stability of the mind.
 
@@ -255,6 +262,7 @@ Does all this discourage you or propel you to press forward and go the distance?
 ### MAINTAINING A STABLE MIND
 
 While I began practicing from a young age, I really started practicing at home in the midst of much suffering. I was in constant pain and sleep was my only rest. Every morning I woke up and the difficulty started again. I did not communicate much at the time. The only question I asked myself at that time was, "Why is the mind suffering?" This question really motivated me to keep watching the mind all the time. At first it was just suffering and I didn't know why. But slowly, from watching that continuously, awareness and samadhi grew and the mind became more peaceful.
+<!-- Converter note: redundant illustration removed, page reader=34 pdf=51 -->
 <!-- page reader=35 pdf=52 -->
 There was less suffering.
 
@@ -298,6 +306,7 @@ When I first began practicing, my teacher would ask me questions and leave them 
 Skill and understanding of how to do right practice is very important. When we become skillful at observing all six of the sense doors and really have a handle on it, that's when we find ourselves confident about practicing at home in our lives. We don't know what circumstances are going to come up and we can't predict what people or situations are going to hit us.
 
 I would liken mindfulness to a mother tending to a baby. Having children is a huge enterprise, as all mothers will know. I once observed a mother caring for her two-year-old and saw just how skillful she was with the toddler as he sat on her lap. She held a conversation with four other people while feeding the child.
+<!-- Converter note: redundant illustration removed, page reader=40 pdf=57 -->
 <!-- page reader=41 pdf=58 -->
 As the toddler moved in her lap, she adjusted along with him, and every now and then gave him some food, and if he didn't like what she gave him, she would put the piece down and give him a different piece and later on pick up the original piece again to give the child. Sometimes she would eat it herself, always going with the flow, not making judgments of the child. Meditation is like this. We may find it difficult in the beginning to mind what we are doing and be mindful as well but it's all practice and habits.
 
@@ -338,6 +347,7 @@ Now is the time for you to get into the boxing ring. I am the coach but all I ca
 When I practiced at home, I would talk with my teacher once every week or so. If you are practicing at home and do not have anyone to ask, ask yourself the question then set it aside. Later, consider what I've said and what the Buddha taught. What have you tried before? What has worked? Should you try one way or another way? Even those who do not meditate will sit down and really think through a life problem if it matters enough to them. The thinking we are referring to with meditation is not just random, abstract thinking but right thinking and use of wisdom.
 
 My teacher never told me not to think. He didn't exactly encourage me to think either, but he did ask me questions that required me to be aware and to reflect on how I was practicing. I eventually discovered the answers and realized that one finds answers by being aware and by questioning.
+<!-- Converter note: redundant illustration removed, page reader=46 pdf=63 -->
 <!-- page reader=47 pdf=64 -->
 When you begin with the why, you are already bringing out your internal curiosity and intelligence. You'll have many questions initially in the learning phase, but you won't have that many in the wisdom phase. At that time, the mind will be clearer and less cluttered. The student is inside you. The teacher is also inside you.
 
@@ -374,6 +384,8 @@ Delusion can be so strong that we are initially attracted to a particular charac
 ### THE WISH FOR EVERYTHING TO BE OKAY
 
 Everyone has a lot of craving, but there is one very strong, but elusive craving. It is the desire for everything in life to be okay. This desire for everything to be okay is very strong and powerful, but we are not aware of it because it hits us at the subconscious level. We grow up thinking that everything must work out the way we want it to and become upset when something tiny goes wrong. The mind immediately becomes frustrated at the slightest hiccup. For example, if we want 10 things and we get all of them, the mind calms down without a problem. If we can't get one or two out of ten, the mind becomes agitated. If we can't get half, the mind goes into depression. If we can't get any, the mind may go crazy.
+
+<!-- Converter note: redundant illustration removed, page reader=52 pdf=69 -->
 
 <!-- page reader=53 pdf=70 -->
 
@@ -421,6 +433,8 @@ You don't need to try to restrict or rein in a restless mind. Just recognize tha
 
 If you know every time there is thinking, you (the meditating mind) don't get drawn into the thinking, right? You will get caught up in the thinking when you don't realize what is happening. Instead of taking the storyline as your object, just know that the thinking mind has arisen. When one new thought has happened, you know. When another new thought has arisen, you know. Many, many new thoughts will arise. Then you begin to observe that the mind that you thought was yours is not yours. The mind is mind, not "mine" or "me."
 
+<!-- Converter note: redundant illustration removed, page reader=58 pdf=75 -->
+
 <!-- page reader=59 pdf=76 -->
 
 ### GOING THROUGH ROADBLOCKS
@@ -466,6 +480,7 @@ The dhamma encompasses everything. All the good and all the bad are all nature. 
 While you can't get something just because you want it or you work for it, there are two things that will move us forward: how much you do and how skillful you are. Pay attention to applying skill and right effort-- these pieces deserve your attention. Meditation is not like the lottery; you don't pay a little and win a huge windfall.
 
 Reducing defilements is a learning process, and you will find that your understanding slowly emerges and moves toward the middle path as you recognize the extremes. Suppressing and expressing are the two different extremes, but you will experience them. Watch what the mind does in those moments, learn what is beneficial and adjust accordingly. If you think something is good, you're at one extreme, if you think something is bad you're at the other extreme.
+<!-- Converter note: redundant illustration removed, page reader=66 pdf=83 -->
 <!-- page reader=67 pdf=84 -->
 You have to see things as they are and where they lie. Therein lies the Middle Way. For example, when a defilement arises in the mind, you neither try to stop nor encourage the defilement. Exercise right view in remembering that this defilement is not you. The defilement will express the amount of power it has and you can't prevent that. Just step back and keep an eye on the defilement, consistently and patiently, learning and figuring out how it functions and its job description. This is a learning process.
 
@@ -500,6 +515,8 @@ Then some trigger would hit me really hard, or hit a sore point that brought up 
 Even when I was feeling better and there was nothing to do, I would not waste my time talking needlessly, and I would always be mindful of something or another.
 
 I became prepared when people came to talk to me. Other people can be full of defilements too and they come and unload their defilements on us. If we are not ready, we get affected and infected. Even with family members, I began to realize that I could not just relax. I could not drop mindfulness. My mindfulness got better and more continuous. This is how we learn from life--our failures and difficulties teach us.
+
+<!-- Converter note: redundant illustration removed, page reader=72 pdf=89 -->
 
 <!-- page reader=73 pdf=90 -->
 
@@ -544,6 +561,7 @@ Yogis usually know about the Five Precepts and Eight Precepts so I do not need t
 There are two aspects of sila or moral conduct: the doing of what should be done, and the not doing of what should not be done. If you know the Patimokkha (the Buddhist monastic code), the Buddha says to do good, avoid evil, and purify the mind. The Buddha says to do what should be done. The Five and Eight Precepts that we always talk about is abstaining from that which should not be done. Remember that there is also the other side: do as much as possible of what should be done.
 
 If we are being mindful all the time and wisdom is growing, we begin to understand what should and shouldn't be done, because we will observe the effects of our actions and learn from that. In my experience, my behavior changed through continuous practice.
+<!-- Converter note: redundant illustration removed, page reader=78 pdf=95 -->
 <!-- page reader=79 pdf=96 -->
 I became very calm and spoke very little or not at all if it was not important. I was serious when I did talk. Being very careful in speech became important in my practice. I practiced refraining from lying, slander, gossip, talking nonsense, speaking harshly, and idle chatter. And as a result, my meditation deepened.
 
@@ -585,6 +603,8 @@ For some time I have had yogis not speak for two-thirds of a retreat and then, i
 
 I did not invent this idea of cultivating awareness while talking. It is nothing extraordinary. The Satipatthana Sutta prescribes, "When silent, be silent with awareness and wisdom, when speaking, speak with awareness and wisdom," but few people practice that. It's difficult to practice being mindful when speaking and seeing. The reasons are that we don't practice being mindful when speaking, seeing, and looking and we also don't have enough momentum in our awareness. The whole point of my retreats is that I'm teaching you a skill that you're supposed to bring into your life, and use in your life, so that mindfulness becomes a way of life. That's why I think it is useful to know and practice being mindful when you speak, especially when you are back home and at work.
 
+<!-- Converter note: redundant illustration removed, page reader=84 pdf=101 -->
+
 <!-- page reader=85 pdf=102 -->
 
 Awareness of speech is not a strange or wonderful thing but something very simple: be mindful when you speak. Some people ask, "What should I be aware of?" and I say, "Know that you are speaking, notice whatever part of the speaking experience is most obvious to you." On retreat we practice observing body sensations and feelings, and observing the mind. All these things are still present when we speak and we want to know which of these catches our attention as we speak. The biggest trap when speaking is the strong desire to speak, wanting a lot to speak. A strong desire to speak is greed and mindfulness then goes out the window.
@@ -620,6 +640,8 @@ When we are speaking, there are three things we can be mindful of: our mind, our
 You need to have your eyes open while meditating in daily life. I learned how to be aware with my eyes open because fellow shopkeepers used to tease me when I meditated at work with my eyes closed. They thought I was sleeping on the job! So I learned to pay attention to the internal landscape while keeping my eyes open. I eventually became more skillful at knowing the difference between seeing and looking, and the people I worked with didn't even know that I was meditating.
 
 If you actively know that you are aware and you are tuned into this awareness, then it's hard to miss the seeing that's happening in this moment. One exercise you can do to help recognize this is to sit with your eyes open when you do sitting meditation. Be naturally attuned to your internal landscape without bringing your attention to your eyes. While this is happening, attention will naturally stray to the process of seeing and you will know that seeing is happening. It can be those moments when the awareness naturally settles on seeing and it can hit us with clarity that seeing is happening right now and being known.
+
+<!-- Converter note: redundant illustration removed, page reader=90 pdf=107 -->
 
 <!-- page reader=91 pdf=108 -->
 
@@ -665,6 +687,8 @@ If you can see the wanting to think, know that. Observe the intensity of the wan
 
 Do you know that you are walking when you are walking around in daily life? You will often be lost in thought. If you realize that this is happening, just know, "The mind is thinking." What is important is what is happening in this moment. You can do what you need to do when you arrive at your destination; there's no need to think about it now. This way the mind will also think less about the future. You can expend a lot of mental energy speculating about the future without actually knowing what is going to happen. If you discover a very different outcome than what you had expected, you have spent a lot of energy on imagination!
 
+<!-- Converter note: redundant illustration removed, page reader=96 pdf=113 -->
+
 <!-- page reader=97 pdf=114 -->
 
 There was a businessman who went to the market to buy goods wholesale to resell later. His journey to the market was filled with thoughts of various prices, how he would try to get there before everybody to get the first pick of goods. When he arrived he found there was nothing there for him! This businessman was a yogi and so he was aware of what his mind was doing this whole time. He realized how much time he had wasted speculating and determined that on future market trips he would relax and make decisions when he arrived.
@@ -704,6 +728,8 @@ When there is an understanding of how these thoughts work in the background, the
 
 It is very important that there is a right attitude when we are working in the world. Sometimes we may feel like we are being taken advantage of or being taken for granted. How different would it be if we thought these people were acting in a certain way because they didn't know any better? If someone were bullying you, it would be really tough to handle! You may get tense, agitated or angry with the bully. What if you thought that this person was only inadvertently doing these things because she didn't know better? How would you feel then? You can better understand and forgive. SELF-JUDGMENTS "Bad" is just a label. Don't label yourself that. When the mind is wholesome, the person is good and when the mind is unwholesome, the person is bad.
 It's only for that moment and that's always changing. Continue to practice and take your time; the fact that you are practicing shows that your mind wants to become better and that means that the mind will become better.
+
+<!-- Converter note: redundant illustration removed, page reader=102 pdf=119 -->
 
 <!-- page reader=103 pdf=120 -->
 
@@ -789,6 +815,7 @@ Meditators often forget to use their natural wisdom when they meditate at home b
 Wisdom is one word but it operates in so many ways.
 
 Sometimes we miss the fact that wisdom is there and doing its work because we aren't familiar with the ways of wisdom. We are not close to wisdom like we are close with close friends. We're more familiar with effort. I see meditators trying hard to stay awake. When we are sleepy we should instead do a bit of investigation of this sleepiness. Why is there sleepiness now?
+<!-- Converter note: redundant illustration removed, page reader=112 pdf=129 -->
 <!-- page reader=113 pdf=130 -->
 What has brought it on? What does it feel like? Instead meditators react negatively to sleepiness. They will try different tactics to fix the sleepiness instead of seeing it as it is and learning more about it. I see this playing out in the dhamma hall during sitting sessions. Some meditator starts falling asleep and the expression on his face shows that he is unhappy with himself as he picks himself up. Blindly continuing these actions could just form bad habits.
 
@@ -815,20 +842,6 @@ It was not something they had considered. Everyone was just sort of going throug
 From one week to the next, the questions would continue: If you're not happy with your life, how do you make yourself happy? How do you deal with it? We brought the Dhamma into the conversation and it turned into Dhamma discussions.
 
 With wisdom, you will also know how to help others.
-
-<!-- page reader=117 pdf=134 -->
-
-Everyone was just sort of
-
-going through life,
-
-time was passing by,
-
-and they'd never given
-
-any thought to how
-
-they were living their own lives.
 
 <!-- page reader=118 pdf=135 -->
 
@@ -867,9 +880,7 @@ When we are experiencing an emotion, we can both be with the emotion and underst
 
 Often, insight minds are momentary and this is normal. We allow these insights to arise repeatedly and gather all these little insights many, many times. The repeated arising of insight impresses that understanding into the mind and each mind that arises then passes along its qualities to the next mind. When insights arise repeatedly, the inheritance of that insight for each successive mind becomes stronger. That's how we get lasting insights.
 
-<!-- page reader=122 pdf=139 -->
-
-If you are personally very involved in trying to do the practice, you will not be able to see what is going on naturally.
+<!-- Converter note: redundant illustration removed, page reader=122 pdf=139 -->
 
 <!-- page reader=123 pdf=140 -->
 
@@ -910,9 +921,7 @@ The real benefit of the Dhamma is not to stop engaging with life issues but to a
 
 May All Beings Be Happy!
 
-<!-- page reader=128 pdf=145 -->
-
-Everybody has wholesome and unwholesome qualities in the mind but learning to cultivate the wholesome qualities is meditation. How do we cultivate these good qualities?
+<!-- Converter note: redundant illustration removed, page reader=128 pdf=145 -->
 
 <!-- page reader=129 pdf=146 -->
 
@@ -950,9 +959,7 @@ You can sit, walk, and lie down as you meditate in your daily lives. The posture
 
 You also need to know how to view these objects that are arising. Whether they are sense objects or your experience, you need to view them as nature. Nature means it is impossible to find a "you" or a "me." Nature is all just a process of cause and effect. There's nothing inherently good or bad in these objects.
 
-<!-- page reader=134 pdf=151 -->
-
-If you are developing greed or aversion towards any kind of sound, it indicates that you have a wrong view of the experience.
+<!-- Converter note: redundant illustration removed, page reader=134 pdf=151 -->
 
 <!-- page reader=135 pdf=152 -->
 
@@ -991,6 +998,7 @@ How can we understand the nature of pain if we just stared at it and it disappea
 Finally, let's discuss talking. We should try to practice right speech and only say what is necessary and wholesome and for this we do need mindfulness. Speaking is all around us in daily life. You do not want to cut off speech without awareness of what you need to do. Use some restraint and know, consider and understand before you speak. Then you will also know if there is a need to talk. If you wanted to say something and you refrained from speaking then continue to know and recognize that you are not speaking but see the thinking going on in the mind.
 
 There are many things that can happen while you are talking. If you are triggered when you are talking to someone, the fact that you are triggered but are still there, with the person, might trigger other emotions like embarrassment or agitation. While the mind may still be agitated, at the very least, you can still be aware.
+<!-- Converter note: redundant illustration removed, page reader=140 pdf=157 -->
 <!-- page reader=141 pdf=158 -->
 The purpose of mindfulness of speech is not to have a perfectly wise response, but to have a mindful conversation. You may have lost your balance in that time but what you need to know is that mindfulness is present through it all. If you are strongly attached to ideas, there will be triggers when someone else presents a conflicting idea. It's like North and South Korea being at war, separated by ideology. You can learn some lessons from these conversations when there is mindfulness. Whenever we say something wrong, we will suffer a little bit but if mindfulness stays with us, we will always learn.
 

@@ -39,6 +39,7 @@ class StructuralInfo(StructuralInfoBase):
             "TableRowCutHasEmptyCellAndLowercaseStart",
             "DiacriticsFoldToBaseLetters",
             "SmileyGlyphsFoldToAnEmoticon",
+            "IllustrationRepeatingBodyIsDropped",
         }
     )
 
@@ -159,17 +160,15 @@ class StructuralInfo(StructuralInfoBase):
             17: {"drop_page": True},
             18: {"drop_page": True},
             19: {"drop_page": True},
-            20: {
-                # Although this illustration is decorated with text (or the other way round), the text content is an extracted quote
-                # from the body of the chapter. We can thus drop it without
-                # content loss.
-                "drop_page": True,
-            },
+            # 20: IllustrationRepeatingBodyIsDropped: this rule means that
+            # although this illustration is decorated with text (or the other
+            # way round), the text content is an extracted quote from the body
+            # of the chapter. We can thus drop it without content loss.
             21: {"chapter_info": {"illumination_delimiter": "Ytime"}},
-            24: {"drop_page": True},  # Illustration with non meaningful text
-            30: {"drop_page": True},  # Illustration with non meaningful text
+            # 24: IllustrationRepeatingBodyIsDropped
+            # 30: IllustrationRepeatingBodyIsDropped
             35: {"paragraph_fits_on_page": True},  # Paragraph nicely ended.
-            36: {"drop_page": True},  # Illustration with non meaningful text
+            # 36: IllustrationRepeatingBodyIsDropped
             37: {"paragraph_fits_on_page": True},
             39: {"paragraph_fits_on_page": True},
             41: {"paragraph_fits_on_page": True},  # This page ends the chapter
@@ -180,14 +179,14 @@ class StructuralInfo(StructuralInfoBase):
                 "type": "illustration",
             },
             43: {"chapter_info": {"illumination_delimiter": "WTwo"}},
-            44: {"drop_page": True},  # Illustration with non meaningful text
+            # 44: IllustrationRepeatingBodyIsDropped
             45: {"paragraph_fits_on_page": True},
             46: {"paragraph_fits_on_page": True},
             48: {"paragraph_fits_on_page": True},
-            50: {"drop_page": True},  # Illustration with non meaningful text
+            # 50: IllustrationRepeatingBodyIsDropped
             51: {"paragraph_fits_on_page": True},
             53: {"paragraph_fits_on_page": True},
-            56: {"drop_page": True},  # Illustration with non meaningful text
+            # 56: IllustrationRepeatingBodyIsDropped
             60: {"paragraph_fits_on_page": True},
             61: {
                 "typo_and_fix": {  # PDF extraction artifact
@@ -195,16 +194,16 @@ class StructuralInfo(StructuralInfoBase):
                     "fix": "GETTING",
                 }
             },
-            62: {"drop_page": True},  # Illustration with non meaningful text
+            # 62: IllustrationRepeatingBodyIsDropped
             63: {"paragraph_fits_on_page": True},
             64: {"type": "illustration"},  # Illustration with valid text
             65: {"chapter_info": {"illumination_delimiter": "Man"}},
             67: {"paragraph_fits_on_page": True},
-            68: {"drop_page": True},
+            # 68: IllustrationRepeatingBodyIsDropped
             70: {"paragraph_fits_on_page": True},
             72: {"paragraph_fits_on_page": True},
             73: {"paragraph_fits_on_page": True},
-            74: {"drop_page": True},
+            # 74: IllustrationRepeatingBodyIsDropped
             76: {"paragraph_fits_on_page": True},
             77: {"drop_page": True},
             78: {"type": "illustration"},
@@ -216,27 +215,27 @@ class StructuralInfo(StructuralInfoBase):
                     "fix": "PAY ATTENTION",
                 }
             },
-            82: {"drop_page": True},
+            # 82: IllustrationRepeatingBodyIsDropped
             84: {"paragraph_fits_on_page": True},
             87: {"paragraph_fits_on_page": True},
-            88: {"drop_page": True},
+            # 88: IllustrationRepeatingBodyIsDropped
             89: {"paragraph_fits_on_page": True},
             90: {"type": "illustration"},
             91: {"chapter_info": {"illumination_delimiter": "Wchange"}},
             92: {"paragraph_fits_on_page": True},
-            94: {"drop_page": True},
+            # 94: IllustrationRepeatingBodyIsDropped
             96: {"paragraph_fits_on_page": True},
             98: {"paragraph_fits_on_page": True},
             99: {"paragraph_fits_on_page": True},
-            100: {"drop_page": True},
+            # 100: IllustrationRepeatingBodyIsDropped
             # 101: dalmatians
             102: {"paragraph_fits_on_page": True},
-            106: {"drop_page": True},
+            # 106: IllustrationRepeatingBodyIsDropped
             111: {"paragraph_fits_on_page": True},
-            112: {"drop_page": True},
+            # 112: IllustrationRepeatingBodyIsDropped
             114: {"paragraph_fits_on_page": True},
             117: {"paragraph_fits_on_page": True},
-            118: {"drop_page": True},
+            # 118: IllustrationRepeatingBodyIsDropped
             119: {"paragraph_fits_on_page": True},
             123: {"paragraph_fits_on_page": True},
             124: {"type": "illustration"},
@@ -244,18 +243,17 @@ class StructuralInfo(StructuralInfoBase):
                 "chapter_info": {"illumination_delimiter": "Wawareness"},
                 "paragraph_fits_on_page": True,
             },
-            128: {
-                # The text of this illustration is a quote that the body of
-                # the next page repeats. It stands inside a paragraph cut by
-                # the page break: kept, it would follow the text of the next
-                # page. We can thus drop it without content loss.
-                "drop_page": True,
-            },
+            # 128: IllustrationRepeatingBodyIsDropped
             132: {"paragraph_fits_on_page": True},
             133: {
-                "type": "illustration",
-                # By default illustrations have no header, unless ... they do
-                "header": True,
+                # This illustration used to be kept, with its header ("type":
+                # "illustration", "header": True: by default illustrations have
+                # no header, unless ... they do). Its text is a quote that the
+                # body of the previous page repeats. The rule
+                # IllustrationRepeatingBodyIsDropped does not see it, because the
+                # running header is glued to the quote (see get_page_header). We
+                # can thus drop it without content loss.
+                "drop_page": True,
             },
             134: {"type": "illustration"},
             135: {
@@ -281,11 +279,7 @@ class StructuralInfo(StructuralInfoBase):
             152: {"paragraph_fits_on_page": True},
             153: {"paragraph_fits_on_page": True},
             154: {"paragraph_fits_on_page": True},
-            156: {
-                # Same as page 128: the quote of this illustration is
-                # repeated by the paragraph that the page break cuts.
-                "drop_page": True,
-            },
+            # 156: IllustrationRepeatingBodyIsDropped
             157: {"paragraph_fits_on_page": True},
             158: {
                 "type": "chapter",
