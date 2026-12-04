@@ -8,6 +8,7 @@ from StructuralInfo import StructuralInfo
 from pdf_to_markdown import (
     PrintDocument,
     print_document_raw_pages,
+    print_rules,
 )
 
 DEBUG = False
@@ -35,6 +36,12 @@ def parse_arguments():
         "--test",
         action="store_true",
         help="Run tests instead of converting.",
+    )
+    parser.add_argument(
+        "--rules",
+        action="store_true",
+        help="Print the typographic rules of the document (JSON) instead of "
+        "converting.",
     )
 
     args = parser.parse_args()
@@ -92,6 +99,9 @@ def convert(maximum_line_length=None):
 
 if __name__ == "__main__":
     args = parse_arguments()
+    if args.rules:
+        print_rules(StructuralInfo())
+        sys.exit(0)
     if args.output_directory and not os.path.isdir(args.output_directory):
         print(f"Output directory not found: {args.output_directory!r}")
         sys.exit(1)
