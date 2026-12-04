@@ -81,8 +81,8 @@ class StructuralInfo(StructuralInfoBase):
                 chapter_name_separator_first_occurrence,
             )
 
-    # class superchapter_to_chapter_splitter(SinglePatternSplitter):
-    class superchapter_to_chapter_splitter(MultiplePatternSplitter):
+    # class sub_chapter_splitter(SinglePatternSplitter):
+    class sub_chapter_splitter(MultiplePatternSplitter):
         def __init__(self):
             # Refer to comments of test class TestChapterRegex within
             # test_main.py for explanations
@@ -109,10 +109,14 @@ class StructuralInfo(StructuralInfoBase):
                 multi_lines_chapter_name,
             )
 
-    class chapter_to_paragraph_splitter(NameLessSinglePatternSplitter):
+    class lowest_level_to_paragraph_splitter(NameLessSinglePatternSplitter):
         def __init__(self):
             breaking_pattern = "\n    "
             NameLessSinglePatternSplitter.__init__(self, breaking_pattern)
+
+    # Document / Chapter / SubChapter / Paragraphs
+    level_names = ("Chapter", "SubChapter")
+    level_splitters = (chapter_splitter, sub_chapter_splitter)
 
     @property
     def total_page_number(self) -> int:
