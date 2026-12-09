@@ -30,6 +30,7 @@ class StructuralInfo(StructuralInfoBase):
     valid_rules = frozenset(
         {
             "LowercaseTailContinues",
+            "IndentedTailStartsParagraph",
             "UnpunctuatedHeadContinues",
             "CompleteHeadUppercaseTailStartsParagraph",
             "ReadingOrderIsLineOrder",
