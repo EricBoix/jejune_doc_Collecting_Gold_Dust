@@ -5,7 +5,13 @@
             "path": "${workspaceRoot}/collecting_gold_dust-words.txt",
             "description": "Words used for Collecting Gold Dust",
             "addWords": true
+        },
+        {
+            "name": "pali",
+            "path": "${workspaceRoot}/../jejune_project/Dictionaries/pali-cspell-dictionary.txt",
+            "description": "Words in pali",
+            "addWords": true
         }
     ],
-    "cSpell.dictionaries": ["collecting_gold_dust"]
+    "cSpell.dictionaries": ["collecting_gold_dust", "pali"]
 }
