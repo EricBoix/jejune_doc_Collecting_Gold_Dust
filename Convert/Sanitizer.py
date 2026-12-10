@@ -20,7 +20,7 @@ class Sanitizer:
             page_number = extracted_page.page_number
             extracted_page.text = drop_cap_rule.repair(
                 extracted_page.text,
-                self.structural_info._get_chapter_info(page_number)[
+                self.structural_info.get_chapter_info(page_number)[
                     "illumination_delimiter"
                 ],
                 self.chapter_splitter.separator_regex,

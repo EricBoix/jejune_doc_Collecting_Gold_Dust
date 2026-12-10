@@ -339,7 +339,7 @@ class StructuralInfo(StructuralInfoBase):
         return True
 
     def _page_is_skipped(self, page_number):
-        return self._page_is_illustration(page_number) or self._page_is_dropped(
+        return self._page_is_illustration(page_number) or self.page_is_dropped(
             page_number
         )
 
@@ -348,7 +348,7 @@ class StructuralInfo(StructuralInfoBase):
             self.convert_to_logical_page_number(page_number) + r" \| " + self.book_title
         )
 
-    def get_chapter_name(self, extracted_page):
+    def get_chapter_name_of_extracted_page(self, extracted_page):
         # Two stages must be distinguished:
         # - Prior to the construction of the chapter of this page: in this case
         #   the chapter name still stands within the extracted_page content
@@ -367,7 +367,7 @@ class StructuralInfo(StructuralInfoBase):
 
     def chapter_page_header(self, extracted_page):
         return (
-            self.get_chapter_name(extracted_page)
+            self.get_chapter_name_of_extracted_page(extracted_page)
             + r" \| "
             + self.convert_to_logical_page_number(extracted_page.page_number)
         )
@@ -386,7 +386,7 @@ class StructuralInfo(StructuralInfoBase):
         # First headers of pages starting a new chapter have that new
         # chapter name as header
         if self.get_chapter_splitter().holds_new_chapter(extracted_page):
-            return self.get_chapter_name(extracted_page)
+            return self.get_chapter_name_of_extracted_page(extracted_page)
 
         ####### Concerning the Preamble (from page 0 to 20 included)
         # Before the body of the book, there is a (quite lengthy) preamble that
@@ -424,7 +424,7 @@ class StructuralInfo(StructuralInfoBase):
                 logical_page_number = self.convert_to_logical_page_number(133)
                 return (
                     self.book_title
-                    + self.get_chapter_name(extracted_page)
+                    + self.get_chapter_name_of_extracted_page(extracted_page)
                     # The header is used as a regex: the pipes must be escaped
                     # and the exact spacing of the pdf text must be matched.
                     + r"\s*\| \| "
