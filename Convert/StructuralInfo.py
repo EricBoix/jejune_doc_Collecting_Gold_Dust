@@ -8,8 +8,6 @@ from pdf_to_markdown import (
     PublicationInfo,
     StructuralInfoBase,
 )
-from DropCapIsRepaired import DropCapIsRepaired
-from Sanitizer import Sanitizer
 
 
 class StructuralInfo(StructuralInfoBase):
@@ -21,7 +19,8 @@ class StructuralInfo(StructuralInfoBase):
 
     # The structural information per se with extension specifics
     # - "type" can be "illustration" (with an optional "header" boolean flag)
-    # - a "chapter_info" can have an optional "illumination_delimiter"
+    # - a page can have an optional "illumination" flag, with its
+    #   "illumination_delimiter" (see the rule IlluminatedLettering)
     EXTRA_PAGE_INFO_KEYS = frozenset({"header"})
 
     # The typographic rules of this book (see pdf-to-markdown, docs/). Declared
@@ -43,13 +42,9 @@ class StructuralInfo(StructuralInfoBase):
             "SmileyGlyphsFoldToAnEmoticon",
             "IllustrationRepeatingBodyIsDropped",
             "RunningHeaderIsRemovedByPattern",
-            "DropCapIsRepaired",
+            "IlluminatedLettering",
         }
     )
-
-    # The rules that only this book has (see pdf-to-markdown, docs/): the
-    # repair of the illuminated initial of its chapters.
-    book_rules = (DropCapIsRepaired(),)
 
     class chapter_splitter(ChapterSplitter):
         """Chapter splitter for Collecting Gold Dust.
@@ -125,7 +120,6 @@ class StructuralInfo(StructuralInfoBase):
 
     def __init__(self):
         StructuralInfoBase.__init__(self)
-        self._sanitizer = Sanitizer(self)
         # The original pdf document has a title that is depicted (as opposed to
         # written in text) in the cover illustration and thus cannot be
         # automatically extracted. This title ends-up embedded in some headers
@@ -145,10 +139,7 @@ class StructuralInfo(StructuralInfoBase):
                 # do not exist in the book. They are a technicality for the
                 # first pages not to be devoid of a belonging chapter:
                 "type": "chapter",
-                "chapter_info": {
-                    "name": "Introduction (ghost chapter)",
-                    "illumination_delimiter": None,
-                },
+                "chapter_info": {"name": "Introduction (ghost chapter)"},
             },
             4: {"drop_page": True},
             5: {
@@ -163,11 +154,12 @@ class StructuralInfo(StructuralInfoBase):
             },
             # 6: implicit "generic"/default page
             7: {
-                "chapter_info": {"illumination_delimiter": "MBhaddanta"},
+                "illumination": True,
+                "illumination_delimiter": "MBhaddanta",
                 "paragraph_fits_on_page": True,  # This page ends the chapter
             },
-            9: {"chapter_info": {"illumination_delimiter": "Iobservation"}},
-            15: {"chapter_info": {"illumination_delimiter": "Wwords"}},
+            9: {"illumination": True, "illumination_delimiter": "Iobservation"},
+            15: {"illumination": True, "illumination_delimiter": "Wwords"},
             16: {"paragraph_fits_on_page": True},  # This page ends the chapter
             17: {"drop_page": True},
             18: {"drop_page": True},
@@ -176,7 +168,7 @@ class StructuralInfo(StructuralInfoBase):
             # although this illustration is decorated with text (or the other
             # way round), the text content is an extracted quote from the body
             # of the chapter. We can thus drop it without content loss.
-            21: {"chapter_info": {"illumination_delimiter": "Ytime"}},
+            21: {"illumination": True, "illumination_delimiter": "Ytime"},
             # 24: IllustrationRepeatingBodyIsDropped
             # 30: IllustrationRepeatingBodyIsDropped
             35: {"paragraph_fits_on_page": True},  # Paragraph nicely ended.
@@ -190,7 +182,7 @@ class StructuralInfo(StructuralInfoBase):
                 # We thus keep it.
                 "type": "illustration",
             },
-            43: {"chapter_info": {"illumination_delimiter": "WTwo"}},
+            43: {"illumination": True, "illumination_delimiter": "WTwo"},
             # 44: IllustrationRepeatingBodyIsDropped
             45: {"paragraph_fits_on_page": True},
             46: {"paragraph_fits_on_page": True},
@@ -209,7 +201,7 @@ class StructuralInfo(StructuralInfoBase):
             # 62: IllustrationRepeatingBodyIsDropped
             63: {"paragraph_fits_on_page": True},
             64: {"type": "illustration"},  # Illustration with valid text
-            65: {"chapter_info": {"illumination_delimiter": "Man"}},
+            65: {"illumination": True, "illumination_delimiter": "Man"},
             67: {"paragraph_fits_on_page": True},
             # 68: IllustrationRepeatingBodyIsDropped
             70: {"paragraph_fits_on_page": True},
@@ -219,7 +211,7 @@ class StructuralInfo(StructuralInfoBase):
             76: {"paragraph_fits_on_page": True},
             77: {"drop_page": True},
             78: {"type": "illustration"},
-            79: {"chapter_info": {"illumination_delimiter": "Dnot"}},
+            79: {"illumination": True, "illumination_delimiter": "Dnot"},
             80: {"paragraph_fits_on_page": True},
             81: {
                 "typo_and_fix": {  # PDF extraction artifact
@@ -233,7 +225,7 @@ class StructuralInfo(StructuralInfoBase):
             # 88: IllustrationRepeatingBodyIsDropped
             89: {"paragraph_fits_on_page": True},
             90: {"type": "illustration"},
-            91: {"chapter_info": {"illumination_delimiter": "Wchange"}},
+            91: {"illumination": True, "illumination_delimiter": "Wchange"},
             92: {"paragraph_fits_on_page": True},
             # 94: IllustrationRepeatingBodyIsDropped
             96: {"paragraph_fits_on_page": True},
@@ -252,7 +244,8 @@ class StructuralInfo(StructuralInfoBase):
             123: {"paragraph_fits_on_page": True},
             124: {"type": "illustration"},
             125: {
-                "chapter_info": {"illumination_delimiter": "Wawareness"},
+                "illumination": True,
+                "illumination_delimiter": "Wawareness",
                 "paragraph_fits_on_page": True,
             },
             # 128: IllustrationRepeatingBodyIsDropped
@@ -273,17 +266,16 @@ class StructuralInfo(StructuralInfoBase):
                 # deal with patterning distinction between chapter and
                 # sub-chapter
                 "type": "chapter",
-                "chapter_info": {
-                    "name": "Continuing the Work",
-                    "illumination_delimiter": "A remember",
-                },
+                "chapter_info": {"name": "Continuing the Work"},
+                "illumination": True,
+                "illumination_delimiter": "A remember",
             },
             136: {"paragraph_fits_on_page": True},
             137: {"paragraph_fits_on_page": True},
             138: {"type": "illustration"},
             143: {"paragraph_fits_on_page": True},
             144: {"type": "illustration"},
-            145: {"chapter_info": {"illumination_delimiter": "Sour"}},
+            145: {"illumination": True, "illumination_delimiter": "Sour"},
             147: {"paragraph_fits_on_page": True},
             148: {"paragraph_fits_on_page": True},
             149: {"paragraph_fits_on_page": True},
@@ -295,10 +287,7 @@ class StructuralInfo(StructuralInfoBase):
             157: {"paragraph_fits_on_page": True},
             158: {
                 "type": "chapter",
-                "chapter_info": {
-                    "name": "Dedication",
-                    "illumination_delimiter": None,
-                },
+                "chapter_info": {"name": "Dedication"},
                 "paragraph_fits_on_page": True,
             },
             159: {"type": "illustration"},  # This Back cover of the book
@@ -437,6 +426,3 @@ class StructuralInfo(StructuralInfoBase):
                 return self.chapter_page_header(extracted_page)
 
         raise ConverterError(f"Header for page number {page_number} is not defined")
-
-    def sanitize_page_text(self, extracted_page):
-        self._sanitizer.sanitize_page_text(extracted_page)
