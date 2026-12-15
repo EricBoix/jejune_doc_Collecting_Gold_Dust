@@ -52,7 +52,11 @@ class StructuralInfo(StructuralInfoBase):
     # of a point. The initial of a chapter (the illumination, see the rule
     # IlluminatedLettering) is set at 52.9 or 53.1 points; the text is set at 11.5
     # points. No fragment lies at the limit of the tolerance of 3 points.
+    # A first line indented by 2 spaces of the layout text sticks out by 6.3
+    # points, one that is not indented by 0.8 or less (rule
+    # IndentedTailStartsParagraph): 5 lies between them.
     geometry = GeometryDeclaration(
+        first_line_indent_in_points=5,
         initial_sizes_in_tenths=frozenset({529, 531}),
     )
 
