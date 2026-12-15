@@ -3,6 +3,7 @@ import roman
 from pdf_to_markdown import (
     ChapterSplitter,
     ConverterError,
+    GeometryDeclaration,
     MultiplePatternSplitter,
     NameLessSinglePatternSplitter,
     PublicationInfo,
@@ -44,6 +45,15 @@ class StructuralInfo(StructuralInfoBase):
             "RunningHeaderIsRemovedByPattern",
             "IlluminatedLettering",
         }
+    )
+
+    # The geometry of the pages (see pdf-to-markdown, GeometryDeclaration and
+    # docs/design_exact_geometry.md), the sizes being the effective size in tenths
+    # of a point. The initial of a chapter (the illumination, see the rule
+    # IlluminatedLettering) is set at 52.9 or 53.1 points; the text is set at 11.5
+    # points. No fragment lies at the limit of the tolerance of 3 points.
+    geometry = GeometryDeclaration(
+        initial_sizes_in_tenths=frozenset({529, 531}),
     )
 
     class chapter_splitter(ChapterSplitter):
