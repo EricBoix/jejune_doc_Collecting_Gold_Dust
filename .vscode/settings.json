@@ -11,7 +11,13 @@
             "path": "${workspaceRoot}/../jejune_project/Dictionaries/pali-cspell-dictionary.txt",
             "description": "Words in pali",
             "addWords": true
+        },
+        {
+            "name": "buddhist_figures",
+            "path": "${workspaceRoot}/../jejune_project/Dictionaries/buddhist_figures-words.txt",
+            "description": "Names of famous Buddhist figures",
+            "addWords": true
         }
     ],
-    "cSpell.dictionaries": ["collecting_gold_dust", "pali"]
+    "cSpell.dictionaries": ["collecting_gold_dust", "pali", "buddhist_figures"]
 }
