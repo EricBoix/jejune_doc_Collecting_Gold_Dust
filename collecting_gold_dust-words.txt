@@ -1,21 +1,14 @@
 ### Proper names
-Ashin
 Bago
-Bhaddanta
 Chiu
 Ghosh
 Kaminer
 Kosalla
-Mahāthera
-Mahathera
 Moushumi
 Reardon
 Sajama
-Sayadaw
-Sayadawgyi
 Shambhala
 Shwe
-Sukha
 Sunanda
 Taalman
 Tawya
@@ -24,45 +17,8 @@ Vicks
 Zeng
 
 ### Path related terms
-ājīvaṭṭhamaka
-ajivatthamaka
-ānāpānasati
-anapanasati
-anatta
-anicca
-bala
-dana
-Dhammam
-dhammas
-dukkha
-gacchami
-kamma
-kuti
-kutis
 meditators
 Meditators
-metta
-mettā
-Nibbāna
-Nibbana
-paññā
-Pātimokkha
-Patimokkha
-Sādhu
-samatha
-Sambuddhassa
-Samma
-saranam
-Satipaṭṭhāna
-Satipatthana
-sīla
-sila
-vedanā
-vedana
-Vihāras
-Viharas
-vipassana
-vipassanā
 
 ### General terms
 dedicatedly
@@ -71,14 +27,10 @@ misbehaviors
 videogames
 
 ### Ad-hoc/lingo/specific (non) terms
-pytest
 Scribd
-toplevel
-venv
 
 # Note: cspell ignores the following entries...
 info@wisdomstreams.org
-runme
 www.ashintejaniya.org
 www.dharmaseed.org
 www.wisdomstreams.org
