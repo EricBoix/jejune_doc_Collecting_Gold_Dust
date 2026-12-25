@@ -7,6 +7,7 @@ slug: collecting-gold-dust
 
 pdf_file: original_data/2019_-_Sayadaw-U-Tejaniya-Collecting-Gold-Dust-Web-Book-1.pdf
 markdown_file: result_data/2019_-_Sayadaw-U-Tejaniya-Collecting-Gold-Dust-Web-Book-1_-_local_converter_annotated.md
+clean_markdown_file: result_data/2019_-_Sayadaw-U-Tejaniya-Collecting-Gold-Dust-Web-Book-1_-_local_converter_clean.md
 
 graph_extractions:
   - model_name:       llama3_70b

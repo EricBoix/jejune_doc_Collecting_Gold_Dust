@@ -3,6 +3,8 @@
 from pathlib import Path
 import re
 
+from pdf_to_markdown import OutputProfile
+
 
 class TestChapterRegex:
     """Test the regex patterns for matching subchapter headings."""
@@ -35,7 +37,7 @@ class TestChapterRegex:
     def test_matches_with_newlines_in_name(self):
         # Example taken from chapter "Mindfulness is a Lifestyle Change" on
         # book page 47.
-        text = "The teacher is also inside you.\n\n\n\"IF YOU LOOK AFTER THE DHAMMA,\nTHE DHAMMA WILL LOOK AFTER YOU\" This work is possible. You need to be patient and work through it for a few years continuously and patiently."
+        text = 'The teacher is also inside you.\n\n\n"IF YOU LOOK AFTER THE DHAMMA,\nTHE DHAMMA WILL LOOK AFTER YOU" This work is possible. You need to be patient and work through it for a few years continuously and patiently.'
         match = re.search(self.MIDDLE_PAGE_SUBCHAPTER_PATTERN, text)
         assert match is not None
         assert match.start() == 31
@@ -43,7 +45,7 @@ class TestChapterRegex:
 
     def test_fails_for_top_page_when_not_on_top(self):
         # Example taken from chapter "Take a Closer Look" on book page 6.
-        text = "Over many years of retreats with my teacher, the late Shwe Oo Min Sayadaw (\"Sayadawgyi\"), I developed these powers, yet I did not use them in life and did not practice them except on retreat."
+        text = 'Over many years of retreats with my teacher, the late Shwe Oo Min Sayadaw ("Sayadawgyi"), I developed these powers, yet I did not use them in life and did not practice them except on retreat.'
         match = re.search(self.TOP_PAGE_SUBCHAPTER_PATTERN, text)
         assert match is None
 
@@ -58,7 +60,7 @@ class TestChapterRegex:
     def test_matches_for_top_page_with_commas_and_double_quotes(self):
         # Example taken from chapter "Mindfulness is a Lifestyle Change" on
         # book page 47.
-        text = "\"IF YOU LOOK AFTER THE DHAMMA, THE DHAMMA WILL LOOK AFTER YOU\" This work is possible. You need to be patient and work through it for a few years continuously and patiently."
+        text = '"IF YOU LOOK AFTER THE DHAMMA, THE DHAMMA WILL LOOK AFTER YOU" This work is possible. You need to be patient and work through it for a few years continuously and patiently.'
         match = re.search(self.TOP_PAGE_SUBCHAPTER_PATTERN, text)
         assert match is not None
         assert match.start() == 0
@@ -87,3 +89,14 @@ def test_main_output_matches_reference():
         / "2019_-_Sayadaw-U-Tejaniya-Collecting-Gold-Dust-Web-Book-1_-_local_converter_annotated.md"
     ).read_text()
     assert output == reference
+
+
+def test_clean_reference_is_the_annotated_reference_without_its_comments():
+    # The manifest serves the clean file (clean_markdown_file): it is the
+    # annotated reference that the clean profile makes, as the writer makes it
+    result_data = Path(__file__).parent / ".." / "result_data"
+    (annotated,) = result_data.glob("*_-_local_converter_annotated.md")
+    clean = annotated.with_name(annotated.name.replace("_annotated.md", "_clean.md"))
+    assert clean.read_text(encoding="utf-8") == OutputProfile.CLEAN.strip(
+        annotated.read_text(encoding="utf-8")
+    )
