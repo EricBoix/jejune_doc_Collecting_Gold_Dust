@@ -6,6 +6,7 @@ import argparse
 from Converter import Converter
 from StructuralInfo import StructuralInfo
 from pdf_to_markdown import (
+    OutputProfile,
     PrintDocument,
     PrintRawPages,
     RuleListing,
@@ -34,6 +35,14 @@ def parse_arguments():
         "is introduced). 0 disables breaking (default: the converter's own value).",
     )
     parser.add_argument(
+        "--profile",
+        choices=[profile.value for profile in OutputProfile],
+        default=OutputProfile.ANNOTATED.value,
+        help="Which comments the markdown carries: clean (none), markers (the "
+        "page markers) or annotated (every comment, the references of the "
+        "sentences among them). Default: annotated.",
+    )
+    parser.add_argument(
         "--test",
         action="store_true",
         help="Run tests instead of converting.",
@@ -57,7 +66,7 @@ def parse_arguments():
     return args
 
 
-def move_outputs_to_output_dir(output_dir):
+def move_outputs_to_output_dir(output_dir, profile):
     # Move all relevant output files
     input_dir = os.getcwd()
     converted_markdown_source = os.path.join(input_dir, "output.md")
@@ -70,7 +79,7 @@ def move_outputs_to_output_dir(output_dir):
 
     converted_markdown_target = os.path.join(
         output_dir,
-        "2019_-_Sayadaw-U-Tejaniya-Collecting-Gold-Dust-Web-Book-1_-_local_converter.md",
+        "2019_-_Sayadaw-U-Tejaniya-Collecting-Gold-Dust-Web-Book-1_-_local_converter_" + profile.value + ".md",
     )
     shutil.move(converted_markdown_source, converted_markdown_target)
     if DEBUG:
@@ -78,7 +87,9 @@ def move_outputs_to_output_dir(output_dir):
         print(f"  - {converted_markdown_target}")
 
 
-def convert(maximum_line_length=None, rule_slug=None):
+def convert(
+    maximum_line_length=None, rule_slug=None, profile=OutputProfile.ANNOTATED
+):
     pdf_filename = os.path.join(
         os.path.dirname(__file__),
         "..",
@@ -100,7 +111,7 @@ def convert(maximum_line_length=None, rule_slug=None):
         print(RuleRecommendation.of_converter(converter).to_json(rule_slug))
         return
     # Generate the markdown file
-    document.to_markdown("output.md")
+    document.to_markdown("output.md", profile)
 
     # On debugging purposes
     if False:
@@ -123,6 +134,7 @@ if __name__ == "__main__":
     if args.test:
         result = subprocess.run(["pytest", "test_main.py"])
         sys.exit(result.returncode)
-    convert(args.maximum_line_length)
+    profile = OutputProfile(args.profile)
+    convert(args.maximum_line_length, profile=profile)
     if args.output_directory:
-        move_outputs_to_output_dir(args.output_directory)
+        move_outputs_to_output_dir(args.output_directory, profile)

@@ -84,6 +84,6 @@ def test_main_output_matches_reference():
         script_dir
         / ".."
         / "result_data"
-        / "2019_-_Sayadaw-U-Tejaniya-Collecting-Gold-Dust-Web-Book-1_-_local_converter.md"
+        / "2019_-_Sayadaw-U-Tejaniya-Collecting-Gold-Dust-Web-Book-1_-_local_converter_annotated.md"
     ).read_text()
     assert output == reference
