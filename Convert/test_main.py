@@ -3,7 +3,7 @@
 from pathlib import Path
 import re
 
-from pdf_to_markdown import OutputProfile
+from pdf_to_markdown import MarkdownToDocument, OutputProfile
 
 
 class TestChapterRegex:
@@ -100,3 +100,12 @@ def test_clean_reference_is_the_annotated_reference_without_its_comments():
     assert clean.read_text(encoding="utf-8") == OutputProfile.CLEAN.strip(
         annotated.read_text(encoding="utf-8")
     )
+
+
+def test_the_references_of_the_annotated_reference_are_those_of_the_numbering():
+    # The references that the file wrote are the valid ones: read as a document
+    # and numbered by the one numbering of pdf-to-markdown, it must give them
+    # back (ReferenceDisagreement otherwise)
+    result_data = Path(__file__).parent / ".." / "result_data"
+    (annotated,) = result_data.glob("*_-_local_converter_annotated.md")
+    MarkdownToDocument(str(annotated)).get_document()
