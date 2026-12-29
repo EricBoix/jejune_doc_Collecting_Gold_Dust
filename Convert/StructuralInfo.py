@@ -19,10 +19,9 @@ class StructuralInfo(StructuralInfoBase):
     )
 
     # The structural information per se with extension specifics
-    # - "type" can be "illustration" (with an optional "header" boolean flag)
+    # - "type" can be "illustration"
     # - a page can have an optional "illumination" flag, with its
     #   "illumination_delimiter" (see the rule IlluminatedLettering)
-    EXTRA_PAGE_INFO_KEYS = frozenset({"header"})
 
     # The typographic rules of this book (see pdf-to-markdown, docs/). Declared
     # by the behaviour of the converter before the rules existed: the evidence
@@ -265,9 +264,7 @@ class StructuralInfo(StructuralInfoBase):
             # 128: IllustrationRepeatingBodyIsDropped
             132: {"paragraph_fits_on_page": True},
             133: {
-                # This illustration used to be kept, with its header ("type":
-                # "illustration", "header": True: by default illustrations have
-                # no header, unless ... they do). Its text is a quote that the
+                # This illustration used to be kept. Its text is a quote that the
                 # body of the previous page repeats. The rule
                 # IllustrationRepeatingBodyIsDropped does not see it, because the
                 # running header is glued to the quote (see get_page_header). We
@@ -335,10 +332,7 @@ class StructuralInfo(StructuralInfoBase):
         # Only illustrations can be headless
         if not self._page_is_illustration(page_number):
             return False
-        # Yet some illustrations still have a header
-        if "header" in self.pages_info[page_number]:
-            return False
-        # Eventually illustrations not flagged as having a header are headless
+        # Illustrations have no header
         return True
 
     def _page_is_skipped(self, page_number):
